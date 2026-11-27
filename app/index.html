@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealScope — Real Black Friday 2026 Deals, Checked</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="kicker">Black Friday · Fri Nov 27, 2026 · Cyber Monday Nov 30</p>
+  <h1>DealScope</h1>
+  <p class="lede">Real Black Friday deals, each price checked on 2026-11-27 and labelled with where it was read. No invented prices: if a deal could not be verified, it is not listed.</p>
+  <div class="stats"><span><strong>21</strong> checked deals</span><span><strong>4</strong> stores</span><span><strong>7</strong> categories</span><span>Best cut <strong>67%</strong></span></div>
+</header>
+<section class="controls" aria-label="Search and filters">
+  <label>Search <input id="search" type="search" placeholder="AirPods, TV, laptop…"></label>
+  <label>Category <select id="category"></select></label>
+  <label>Store <select id="store"></select></label>
+  <label>Verdict <select id="signal"><option>All</option><option value="new-low">New low</option><option value="strong">Strong price</option><option value="modest">Modest cut</option><option value="check-was">Check the was-price</option></select></label>
+  <label>Discount <span id="minoff-label">0%+ off</span> <input id="minoff" type="range" min="0" max="60" step="5" value="0"></label>
+  <label>Sort <select id="sort"><option value="discount">Biggest discount</option><option value="price">Lowest price</option><option value="saving">Biggest saving</option></select></label>
+  <button id="reset" type="button">Reset filters</button>
+  <p id="count" role="status"></p>
+</section>
+<section id="compare" class="compare"></section>
+<main id="grid" class="grid"></main>
+<aside id="detail" class="detail" hidden></aside>
+<section class="how">
+  <h2>How to read the verdicts</h2>
+  <ul>
+    <li><strong>New low</strong> — the source reported a record or all-time low.</li>
+    <li><strong>Strong price</strong> — a deep cut against a list or regular price.</li>
+    <li><strong>Modest cut</strong> — a real saving, but not a headline discount.</li>
+    <li><strong>Check the was-price</strong> — the was-price is the store's own comparable value, so judge the sale price itself.</li>
+  </ul>
+  <p>Every card shows the sale price, the usual price, the discount, the store link, the date the price was checked (2026-11-27) and the source it was read from. Black Friday prices move fast — confirm at the store before buying.</p>
+</section>
+<script type="module" src="main.js"></script>
+</body>
+</html>
